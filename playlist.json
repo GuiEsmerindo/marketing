@@ -1,7 +1,0 @@
-{
-  "verificar_a_cada_min": 5,
-  "itens": [
-    {"tipo": "imagem", "arquivo": "midia/teste-1.svg", "duracao": 8},
-    {"tipo": "imagem", "arquivo": "midia/teste-2.svg", "duracao": 8, "inicio": "2026-11-01", "fim": "2027-12-31", "dias": [0,1,2,3,4,5,6], "horario": ["00:00", "23:59"]}
-  ]
-}
